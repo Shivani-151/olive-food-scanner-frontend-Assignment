@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Olive – The Safest Way to Shop for Groceries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#" class="nav-logo">
+    <div class="leaf"></div>
+    Olive
+  </a>
+  <ul class="nav-links">
+    <li><a href="#">Solutions</a></li>
+    <li><a href="#">Features</a></li>
+    <li><a href="#">Pricing</a></li>
+    <li><a href="#">Blog</a></li>
+    <li><a href="#">Restaurants</a></li>
+    <li><a href="#">Food</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="btn-signin">Sign in</button>
+    <a href="#" class="btn-primary">Get Olive</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section style="max-width:1280px;margin:0 auto;padding:0 5%;">
+  <div class="hero" style="padding-left:0;padding-right:0;">
+    <div class="hero-left">
+      <div class="trust-badge fade-up">
+        <div class="trust-avatars">
+          <span title="John">JD</span>
+          <span title="Robert">RJ</span>
+          <span title="Jane">JS</span>
+          <span title="Emily">ED</span>
+        </div>
+        <span class="trust-text"><strong>3k+</strong> Trusted by thousands of healthy families</span>
+      </div>
+
+      <h1 class="fade-up delay-1">The <em>Safest Way</em> to Shop for Groceries</h1>
+      <p class="fade-up delay-2">Use the Olive Food Scanner App to instantly eliminate harmful ingredients from your family's diet and get expert-backed food insights.</p>
+
+      <div class="hero-cta fade-up delay-3">
+        <a href="#" class="btn-ios">
+          <svg viewBox="0 0 24 24"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          Download for iOS
+        </a>
+      </div>
+
+      <!-- Scrolling ticker -->
+      <div class="ticker-wrap fade-up delay-4" style="margin-top:40px;">
+        <div class="ticker-track" id="tickerMain"></div>
+      </div>
+    </div>
+
+    <!-- Phone Mockup -->
+    <div class="hero-right">
+      <div class="glow-bg"></div>
+      <div class="floating-tag tag-1">✅ Safe to consume</div>
+      <div class="floating-tag tag-2">⚠️ Seed oils detected</div>
+
+      <div class="phone-mockup">
+        <div class="phone-inner">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="scan-header">
+              <span>Olive Scanner</span>
+              <div class="scan-icon">
+                <svg viewBox="0 0 24 24"><rect x="3" y="3" width="5" height="5"/><rect x="16" y="3" width="5" height="5"/><rect x="3" y="16" width="5" height="5"/><line x1="16" y1="16" x2="21" y2="21"/><line x1="11" y1="3" x2="11" y2="8"/><line x1="11" y1="11" x2="21" y2="11"/><line x1="11" y1="16" x2="11" y2="21"/></svg>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-icon">🥯</div>
+              <div class="product-info">
+                <div class="product-name">Organic Bagels</div>
+                <div class="product-sub">Dave's Killer Bread</div>
+              </div>
+              <div class="score-badge">
+                <div class="score-num good">87</div>
+                <div class="score-label">/100</div>
+                <div class="score-bar-wrap"><div class="score-bar good" style="width:87%"></div></div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-icon">🧂</div>
+              <div class="product-info">
+                <div class="product-name">Sea Salt & Vinegar Crisps</div>
+                <div class="product-sub">Kettle Brand</div>
+              </div>
+              <div class="score-badge">
+                <div class="score-num warn">54</div>
+                <div class="score-label">/100</div>
+                <div class="score-bar-wrap"><div class="score-bar warn" style="width:54%"></div></div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-icon">🥛</div>
+              <div class="product-info">
+                <div class="product-name">Grade A Raw Jersey Milk</div>
+                <div class="product-sub">Straus Family</div>
+              </div>
+              <div class="score-badge">
+                <div class="score-num good">92</div>
+                <div class="score-label">/100</div>
+                <div class="score-bar-wrap"><div class="score-bar good" style="width:92%"></div></div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-icon">🍫</div>
+              <div class="product-info">
+                <div class="product-name">Chocolate Chip Larabar</div>
+                <div class="product-sub">Larabar</div>
+              </div>
+              <div class="score-badge">
+                <div class="score-num bad">31</div>
+                <div class="score-label">/100</div>
+                <div class="score-bar-wrap"><div class="score-bar bad" style="width:31%"></div></div>
+              </div>
+            </div>
+
+            <div class="product-card">
+              <div class="product-icon">💧</div>
+              <div class="product-info">
+                <div class="product-name">San Pellegrino Sparkling</div>
+                <div class="product-sub">Natural Mineral Water</div>
+              </div>
+              <div class="score-badge">
+                <div class="score-num good">95</div>
+                <div class="score-label">/100</div>
+                <div class="score-bar-wrap"><div class="score-bar good" style="width:95%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <div style="text-align:center;">
+    <span class="section-tag">How It Works</span>
+    <h2 class="section-title">How the Olive Food Scanner App Works</h2>
+    <p class="section-sub" style="margin:0 auto 52px;">Three simple steps to protect your family from harmful ingredients.</p>
+  </div>
+
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-num">01</div>
+      <div class="step-icon">📷</div>
+      <h3>Scan &amp; Detect Barcode</h3>
+      <p>When you open Olive, simply scan the barcode to instantly detect product ingredients. Olive's intuitive design means busy parents can quickly see which items contain harmful substances.</p>
+      <div class="mini-ticker-wrap">
+        <div class="mini-ticker" id="miniTicker1"></div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-num">02</div>
+      <div class="step-icon">🔬</div>
+      <h3>Data Analysis &amp; Validation</h3>
+      <p>Our food scanner app compares product data with an extensive, up-to-date food database. Using expert nutritional guidelines, Olive filters out potentially dangerous ingredients.</p>
+      <div style="margin-top:16px;background:var(--green-pale);border-radius:10px;padding:12px;display:flex;align-items:center;gap:10px;">
+        <span style="font-size:1.4rem;">✅</span>
+        <div>
+          <div style="font-size:0.75rem;font-weight:700;color:var(--green);">Safe to consume</div>
+          <div style="font-size:0.68rem;color:var(--muted);">Verified against 1M+ product database</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-num">03</div>
+      <div class="step-icon">💡</div>
+      <h3>Actionable Insights &amp; Recommendations</h3>
+      <p>Olive provides tailored insights and healthier product suggestions, proactively flagging harmful ingredients and offering personalized recommendations for your family's nutrition.</p>
+      <div class="mini-ticker-wrap" style="margin-top:16px;">
+        <div class="mini-ticker" id="miniTicker2"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INGREDIENT FLAGS TICKER -->
+<div class="flags-section">
+  <div class="flags-row good" id="flagsGood"></div>
+  <div class="flags-row bad" id="flagsBad"></div>
+</div>
+
+<!-- HEALTH BENEFITS -->
+<section class="benefits-section">
+  <div class="benefits-inner">
+    <span class="section-tag">Health Benefits</span>
+    <h2 class="section-title">Health Benefits of Using Olive</h2>
+    <p class="section-sub">Olive proactively flags harmful ingredients and offers personalized recommendations, empowering you to make better choices for your family's health.</p>
+
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-icon">🎯</div>
+        <h3>Achieve Nutritional Clarity</h3>
+        <p>Olive breaks down every ingredient into clear, actionable information. Our ranking system is designed by registered holistic health experts, scoring products out of 100 based on additives, seed oils, processing level, and detected toxins.</p>
+        <div style="margin-top:16px;background:rgba(74,140,92,0.15);border-radius:12px;padding:16px;display:flex;align-items:center;gap:16px;">
+          <div>
+            <div style="font-size:0.7rem;color:rgba(255,255,255,0.4);margin-bottom:2px;">Straus Ice Cream</div>
+            <div style="font-size:2.5rem;font-weight:900;color:#7ec894;line-height:1;">87<span style="font-size:1rem;color:rgba(255,255,255,0.3)">/100</span></div>
+            <div style="font-size:0.72rem;font-weight:700;color:#7ec894;text-transform:uppercase;letter-spacing:0.05em;">Excellent</div>
+          </div>
+          <div style="flex:1;">
+            <div style="height:6px;background:rgba(255,255,255,0.1);border-radius:6px;overflow:hidden;">
+              <div style="width:87%;height:100%;background:#7ec894;border-radius:6px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">🛡️</div>
+        <h3>Proactive Ingredient Filtering</h3>
+        <p>Olive flags harmful additives and controversial ingredients before they become mainstream concerns. Keeps you ahead of potential food safety concerns and gives busy parents confidence every time.</p>
+        <div class="tags-row" style="margin-top:16px;">
+          <span class="tag-good">✓ Cholesterol-Free</span>
+          <span class="tag-good">✓ High Fibre</span>
+          <span class="tag-good">✓ No MSG</span>
+          <span class="tag-good">✓ Gluten-Free</span>
+          <span class="tag-bad">⚠ Sodium Nitrite</span>
+          <span class="tag-bad">⚠ TBHQ</span>
+          <span class="tag-bad">⚠ Carrageenan</span>
+          <span class="tag-bad">⚠ Aspartame</span>
+        </div>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-icon">❤️</div>
+        <h3>Real Health Outcomes for Your Family</h3>
+        <p>Empowers parents to feel more in control of their family's health. Delivers personalized suggestions for healthier food choices and promotes long-term well-being through informed, balanced decisions.</p>
+        <div style="margin-top:16px;display:flex;flex-direction:column;gap:8px;">
+          <div style="display:flex;align-items:center;gap:8px;font-size:0.8rem;color:rgba(255,255,255,0.6);">
+            <span style="color:#7ec894;font-weight:700;">✓</span> Empowers parents to stay in control
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;font-size:0.8rem;color:rgba(255,255,255,0.6);">
+            <span style="color:#7ec894;font-weight:700;">✓</span> Personalized healthier suggestions
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;font-size:0.8rem;color:rgba(255,255,255,0.6);">
+            <span style="color:#7ec894;font-weight:700;">✓</span> Long-term well-being decisions
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;">
+      <a href="#" class="btn-primary" style="font-size:1rem;padding:14px 32px;">Download for iOS</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="testimonials-inner">
+    <span class="section-tag">Testimonials</span>
+    <h2 class="section-title">Real Mothers. Real Results.</h2>
+    <p class="section-sub">Thousands of families trust Olive to make healthier, safer choices every day.</p>
+
+    <div class="testimonials-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Olive has completely changed the way I shop for my family. I feel confident knowing exactly what's in our food before it ever hits our pantry."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">ML</div>
+          <div>
+            <div class="testi-name">Megan L.</div>
+            <div class="testi-tag">Mother of 3</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Meal planning used to be stressful. Now I scan, get recommendations, and feel great about what my kids are eating. It's that easy."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">TB</div>
+          <div>
+            <div class="testi-name">Tina B.</div>
+            <div class="testi-tag">Nutritionist & Mom</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"After just a week of using Olive, I feel more in control of my family's nutrition than ever before. It's empowering to make informed choices so quickly."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">LM</div>
+          <div>
+            <div class="testi-name">Lila M.</div>
+            <div class="testi-tag">Health Coach</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-badge">
+      📖 Read all 3,147+ reviews
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="comparison-section">
+  <div style="text-align:center;margin-bottom:48px;">
+    <span class="section-tag">Comparison</span>
+    <h2 class="section-title">Olive Food Scanner App vs. The Rest</h2>
+  </div>
+
+  <table class="comparison-table">
+    <thead>
+      <tr>
+        <th>Feature</th>
+        <th class="olive-col">🌿 Olive</th>
+        <th>Yuka</th>
+        <th>Bobby Approved</th>
+        <th>Others</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Detailed Product Breakdown</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="check">✓</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+      </tr>
+      <tr>
+        <td>Comprehensive Water Data</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+      </tr>
+      <tr>
+        <td>Seed Oil Free Dining Map</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+      </tr>
+      <tr>
+        <td>Seed Oil Flagging</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="check">✓</span></td>
+        <td><span class="cross">–</span></td>
+      </tr>
+      <tr>
+        <td>Certified Lab-Testing Data</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+      </tr>
+      <tr>
+        <td>Healthy Choices</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="check">✓</span></td>
+        <td><span class="check">✓</span></td>
+        <td><span class="check">✓</span></td>
+      </tr>
+      <tr>
+        <td>Honest Pricing</td>
+        <td><span class="check">✓</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+        <td><span class="cross">–</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div style="text-align:center;margin-top:32px;">
+    <a href="#" class="btn-primary" style="font-size:1rem;padding:14px 32px;">Download for iOS</a>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section">
+  <div class="pricing-inner">
+    <span class="section-tag">Pricing</span>
+    <h2 class="section-title">Simple, Honest Pricing</h2>
+    <p class="section-sub" style="margin:0 auto;">No hidden fees. No brand deals. Just pure, unbiased food intelligence.</p>
+
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="pricing-plan">monthly</div>
+        <div class="pricing-price">$14.99 <span>/ month</span></div>
+        <ul class="pricing-features">
+          <li>Unlimited Scans</li>
+          <li>Unlimited Database Searches</li>
+          <li>Comprehensive Lab-Testing Data</li>
+        </ul>
+        <button class="btn-subscribe">Subscribe</button>
+      </div>
+
+      <div class="pricing-card featured">
+        <div class="featured-badge">Most Popular – 60% Savings</div>
+        <div class="pricing-plan">yearly</div>
+        <div class="pricing-price">$69.99 <span>/ year</span></div>
+        <div class="pricing-orig">$179.88 / year</div>
+        <div class="pricing-savings">Get 7 months free</div>
+        <ul class="pricing-features">
+          <li>Everything in monthly plan</li>
+          <li>Get 7 months free</li>
+          <li>60% Savings vs monthly</li>
+        </ul>
+        <button class="btn-subscribe">Subscribe</button>
+      </div>
+    </div>
+
+    <div style="margin-top:32px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--green-pale);border-radius:14px;padding:16px 24px;">
+      <span style="font-size:1.3rem;">🛡️</span>
+      <div>
+        <div style="font-weight:700;color:var(--dark);font-size:0.9rem;">100% Independent. Always.</div>
+        <div style="font-size:0.82rem;color:var(--muted);">We never monetize through brand deals, affiliate links, or ads — so you can trust our recommendations are always aligned with our users.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner" style="max-width:1280px;margin:0 auto 80px;margin-left:5%;margin-right:5%;width:auto;">
+  <div class="cta-left">
+    <h2>Protect Your Family From Hidden Toxins</h2>
+    <p>Sign up for Olive today and start making safer, smarter food choices.</p>
+  </div>
+  <div class="cta-right">
+    <button class="btn-white">Download for iOS</button>
+    <span class="cta-note">100% Independent. Always.</span>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="faq-section" style="max-width:800px;margin:0 auto;padding:0 5% 80px;">
+  <div style="text-align:center;margin-bottom:40px;">
+    <span class="section-tag">FAQ</span>
+    <h2 class="section-title">Frequently Asked Questions by Parents</h2>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      What is the Food Scanner App and how does it work?
+      <span class="faq-arrow">▾</span>
+    </div>
+    <div class="faq-answer">
+      <p>Olive is a food scanner app that lets you scan any grocery product's barcode and instantly see a health score, ingredient breakdown, and personalized recommendations. Simply open the app, point your camera at the barcode, and get results in seconds.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      How does Olive ensure the accuracy of the Food Scanner App results?
+      <span class="faq-arrow">▾</span>
+    </div>
+    <div class="faq-answer">
+      <p>Our database is maintained by registered holistic health experts and is cross-referenced with certified lab-testing data. We continuously update our database with new products and the latest nutritional research to ensure accurate, up-to-date results.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      Which products can I scan with the Food Scanner App?
+      <span class="faq-arrow">▾</span>
+    </div>
+    <div class="faq-answer">
+      <p>Olive has a database of over 1 million products including packaged foods, beverages, and more. If a product has a barcode, you can scan it. We're continuously expanding our database to include more products every day.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      Can the Food Scanner App be customized to my family's dietary needs?
+      <span class="faq-arrow">▾</span>
+    </div>
+    <div class="faq-answer">
+      <p>Yes! Olive allows you to set dietary preferences, allergen flags, and health goals. The app will then tailor its recommendations and alerts to match your family's specific needs and nutritional requirements.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      Is my data secure when I use the Olive?
+      <span class="faq-arrow">▾</span>
+    </div>
+    <div class="faq-answer">
+      <p>Absolutely. We take your privacy seriously. Your data is encrypted and never sold to third parties. We have no brand deals, affiliate links, or advertising — our only incentive is providing you with the best, most honest recommendations.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question" onclick="toggleFaq(this)">
+      When will the Android version of the Food Scanner App be available?
+      <span class="faq-arrow">▾</span>
+    </div>
+    <div class="faq-answer">
+      <p>An Android version is currently in development. Sign up for our newsletter to be the first to know when it launches. We're working hard to bring Olive's powerful food scanning capabilities to Android users as soon as possible.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER CTA -->
+<div style="background:var(--green-pale);padding:60px 5%;text-align:center;border-top:1px solid var(--green-mint);">
+  <div style="max-width:600px;margin:0 auto;">
+    <div style="font-size:1.5rem;margin-bottom:12px;">🌿</div>
+    <h2 style="font-family:'DM Serif Display',serif;font-size:1.8rem;color:var(--dark);margin-bottom:8px;">Keep your family safe with Olive</h2>
+    <p style="color:var(--muted);margin-bottom:24px;font-size:0.9rem;">Effortless food scanning · Peace of mind for parents · Healthy product recommendations</p>
+    <a href="#" class="btn-primary" style="font-size:1rem;padding:14px 32px;">Download for iOS</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" style="color:var(--white);">
+          <div class="leaf"></div>
+          Olive
+        </a>
+        <p>Join a supportive community of over 200,000 users. Get expert-backed insights and simplify food choices.</p>
+        <div style="font-size:0.78rem;color:rgba(255,255,255,0.4);margin-bottom:12px;">Get the latest lab testing data sent directly to your inbox.</div>
+        <div class="footer-email-row">
+          <input type="email" placeholder="Enter email address" />
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="#">Explore Foods</a>
+        <a href="#">Allergy Scanner App</a>
+        <a href="#">Gluten Free Scanner</a>
+        <a href="#">Dairy Free App</a>
+        <a href="#">Food Ingredient Checker</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Blog</a>
+        <a href="#">Email us</a>
+        <a href="#">Contact us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Medical Consent</a>
+        <a href="#">Sign in</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Olive Inc.</span>
+      <div class="footer-bottom-links">
+        <a href="#">Terms of Service</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
